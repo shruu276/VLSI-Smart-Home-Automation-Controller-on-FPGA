@@ -1,0 +1,32 @@
+# Simulation files
+*.vcd
+*.vvp
+*.log
+
+# Vivado build artifacts
+/build/
+.Xil/
+*.jou
+*.log
+*.pb
+*.str
+*.dir
+*.bit
+*.bin
+*.mcs
+*.prm
+*.xml
+*.html
+*.txt
+xsim.dir/
+webtalk*
+vivado*
+.ip_user_files/
+.srcs/
+.sim/
+.runs/
+.hw/
+.cache/
+.data/
+.gen/
+.xpr
